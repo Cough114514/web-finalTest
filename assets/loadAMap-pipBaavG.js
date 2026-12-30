@@ -1,0 +1,1 @@
+function e(){return new Promise((e,t)=>{if(window.AMap)return e();let n=document.createElement(`script`);n.src=`https://webapi.amap.com/maps?v=2.0&key=fdc37ac27ca57b5403881443a40ade5f`,n.onload=()=>e(),n.onerror=e=>t(e),document.head.appendChild(n)})}export{e as t};
